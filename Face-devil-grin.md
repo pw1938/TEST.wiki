@@ -13,4 +13,4 @@ Hallo <input type="text" name="name" value="pw1938">
 <li><a href="http://localhost:8181/">Jenkins-Server</a></li>
 </body></html>
 
-[Jenkins-Server (zeitweilig in Betrieb)](http://localhost:8181/)
+[Jenkins-Server (zeitweilig in Betrieb)](http://192.168.99.100:8181/)
