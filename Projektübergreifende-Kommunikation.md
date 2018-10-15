@@ -5,10 +5,11 @@ erfolgt in unserem Projekt über das [TEST-Wiki](https://github.com/pw1938/TEST/
 **(Das TEST-Wiki wird moderiert)**
 
 Leider bietet das GitHub-Wiki nicht den von anderen Wikis gewohnten Komfort. Vor allem bietet es nur ein rudimentäres Markdown. Ein zentraler Dokumenten-Server ist ebenfalls nicht vorhanden.
-Wie in der Page **"Face-Devil-Grin"** gezeigt wird , kann man in den Texten MD- und HTML-Formatierungselemente mischen. Allerdings werden aktive HTML-Elemente (z.B. Input-Boxen) ignoriert.
+
+Wie in der Page **"Face-Devil-Grin"** gezeigt wird, kann man in den Texten MD- und HTML-Formatierungselemente mischen. Allerdings werden aktive HTML-Elemente (z.B. Input-Boxen) ignoriert.
 Scripte werden ebenfalls ignoriert.
 
-Standard-Test-Mitteilungen können direkt angegeben werden. 
+Standard-Text-Mitteilungen können direkt angegeben werden. 
 Bei Bedarf können sie mit einfacher ASCII-Grafik aufgehübscht werden.
 Beispiel:
 
