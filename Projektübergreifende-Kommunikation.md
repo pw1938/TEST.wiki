@@ -35,7 +35,7 @@ Beispiel:
 
 Bilder und formatierte Mitteilungen erfordern besondere Maßnahmen.
 
-Soll ein **Bild** (Formate: PNG, JPG, JPEG, GIF) in eine Standard-Test-Mitteilung eingebettet werden, so wird nur der entsprechende Link zu unserem zentralen Dokumenten-Server angegeben.
+Soll ein **Bild** (Formate: PNG, JPG, JPEG, GIF) in eine Standard-Text-Mitteilung eingebettet werden, so wird nur der entsprechende Link zu unserem zentralen Dokumenten-Server angegeben.
 Beispiel:
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Face-devil-grin.svg/200px-Face-devil-grin.svg.png"/>
