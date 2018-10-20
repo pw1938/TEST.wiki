@@ -1,13 +1,11 @@
 # Projektübergreifende Kommunikation 
-Die projektübergreifende Kommunikation 
-**Entwicklung <--> Integration <--> Deployment**
-erfolgt in unserem Projekt über das [TEST-Wiki](https://github.com/pw1938/TEST/wiki).
+Die projektübergreifende Kommunikation  
+**Entwicklung <--> Integration <--> Deployment**  
+erfolgt in unserem Projekt über das [TEST-Wiki](https://github.com/pw1938/TEST/wiki).  
 **(Das TEST-Wiki wird moderiert)**
 
-Leider bietet das GitHub-Wiki nicht den von anderen Wikis gewohnten Komfort. Ein zentraler Dokumenten-Server ist nicht verfügbar. 
-
-Vor allem bietet es nur ein **rudimentäres** Markdown. 
-
+Leider bietet das GitHub-Wiki nicht den von anderen Wikis gewohnten Komfort. Ein zentraler Dokumenten-Server ist nicht verfügbar.  
+Vor allem bietet es nur ein **rudimentäres** Markdown.  
 [GITHUB  F L A V O R E D   MARKDOWN](https://enterprise.github.com/downloads/en/markdown-cheatsheet.pdf)
 
 Wie in der Page **"Face-Devil-Grin"** gezeigt wird, kann man in den Texten MD- und HTML-Formatierungselemente mischen. Allerdings werden aktive HTML-Elemente (z.B. Input-Boxen) ignoriert.
